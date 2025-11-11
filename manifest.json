@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Extractamundo",
+  "description": "Extracts links from a selected div and exports them.",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "extractamundo_icon16.png",
+      "48": "extractamundo_icon48.png",
+      "128": "extractamundo_icon128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

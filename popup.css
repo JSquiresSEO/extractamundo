@@ -1,0 +1,59 @@
+body {
+  font-family: 'Arial', sans-serif;
+  padding: 15px;
+  min-width: 250px;
+  background-color: #e0e0e0; /* Slightly darker grey background */
+  color: #333; /* Dark grey text */
+}
+
+h2 {
+  color: #5a5a5a; /* Slightly darker grey for heading */
+  border-bottom: 1px solid #ccc; /* Subtle bottom border */
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+#links-container {
+  margin-top: 15px;
+  max-height: 200px; /* Limit height and add scroll if needed */
+  overflow-y: auto;
+  border: 1px solid #eee; /* Light border */
+  padding: 10px;
+  background-color: #fff; /* White background for the container */
+  border-radius: 5px; /* Rounded corners */
+}
+
+#links-container p {
+  margin-bottom: 5px; /* Space between links */
+  padding-bottom: 5px;
+  border-bottom: 1px dotted #eee; /* Dotted separator */
+  word-wrap: break-word; /* Break long links */
+}
+
+#links-container p:last-child {
+  border-bottom: none; /* No border for the last link */
+  padding-bottom: 0;
+}
+
+#export-button {
+  display: block; /* Make the button a block element */
+  width: 100%; /* Full width button */
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #5cb85c; /* Green color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease; /* Smooth transition on hover */
+}
+
+#export-button:hover {
+  background-color: #4cae4c; /* Darker green on hover */
+}
+
+#export-button:disabled {
+  background-color: #cccccc; /* Grey out when disabled */
+  cursor: not-allowed;
+}
